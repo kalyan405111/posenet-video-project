@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>PoseNet Demo</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #0f172a;
+      color: white;
+      font-family: Arial;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      gap: 40px;
+    }
+
+    .box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .label {
+      margin-top: 10px;
+      font-size: 16px;
+      color: #22c55e;
+      font-weight: bold;
+    }
+
+    video, canvas {
+      border-radius: 10px;
+      border: 2px solid #22c55e;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="box" id="videoBox">
+    <div class="label">Normal Video</div>
+  </div>
+
+  <div class="box" id="poseBox">
+    <div class="label">PoseNet Output</div>
+  </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/addons/p5.dom.min.js"></script>
+<script src="https://unpkg.com/ml5@0.12.2/dist/ml5.min.js"></script>
+
+<script src="sketch.js"></script>
+
+</body>
+</html>
